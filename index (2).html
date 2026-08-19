@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rupeesto dollar</title>
+    <style>
+        body{
+       background-color: deepskyblue;
+        }
+        #container {
+            width: 400px;
+            margin: 50px auto;
+            padding: 30px;
+            text-align: center;
+            background-color: rgb(110, 8, 244);
+        }
+
+        #input-box input {
+            width: 90%;
+            padding: 10px;
+        }
+
+        button {
+            padding: 15px;
+            margin: 20px;
+            background-color: rgb(2, 199, 249);
+            border: none;
+            font-weight: bold;
+        }
+
+        #result {
+            margin: 20px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+<div id="container">
+
+    <h2 id="heading">Rupees to Dollar</h2>
+
+    <div id="input-box">
+        <input type="text" id="display" placeholder="Enter amount in Rupees">
+    </div>
+
+    <div class="button">
+        <button onclick="buttonclick()">Convert into Dollar</button>
+    </div>
+
+    <div id="result">output here</div>
+
+</div>
+
+<script>
+
+function buttonclick(){
+
+    let displays = Number(document.getElementById("display").value);
+
+    let dollar = displays / 83;
+
+    document.getElementById("result").innerHTML =
+        "$ " + dollar.toFixed(2);
+}
+
+</script>
+
+</body>
+</html>
